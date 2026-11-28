@@ -1,0 +1,18 @@
+﻿# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.session
+*.session-journal
+
+# Dependencies & Build Outputs
+node_modules/
+frontend/node_modules/
+target/
+dist/
+build/
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
